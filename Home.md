@@ -27,7 +27,12 @@ Luokkarakenne hahmotelma kuinka tilasto statiikka tullaan hakemaan pelinkehittä
 
 ### Tietokanta
 Tietokanta hahmotelma mitä tullaan käyttämään tilasto statiikan tallennus paikkana.
+
+Yleis hahmotelma:
+
 ![ERD basic](https://github.com/lahjo/palvelinohjelmointi-harjoitustyo/blob/master/erdBasic.PNG)
+
+Syvennetty hahmotelma:
 ![ERDFull](https://github.com/lahjo/palvelinohjelmointi-harjoitustyo/blob/master/ERDFull.png)
 
 ### Arkkitehtuuri kuvaus
