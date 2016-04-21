@@ -45,3 +45,9 @@ Tietokanta hahmotelma mitä tullaan käyttämään tilasto statiikan tallennus p
 ### Arkkitehtuuri kuvaus
 Yleiskuvaus käytetyistä teknologioista ja arkkitehtuuri ratkaisuista.
 ![Arkkitehtuuri](https://github.com/lahjo/palvelinohjelmointi-harjoitustyo/blob/master/esportOhjelmanArkkitehtuuri.png)
+
+### Työnjako
+Työnjako jakautui Front- ja Backend tyyppiseen jaoetteluun. 
+
+Backend - Joonas Lähteinen : 90h
+Frontend - Toni Pajukanta  : 50h
