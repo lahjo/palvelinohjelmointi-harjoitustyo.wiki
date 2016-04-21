@@ -26,8 +26,10 @@ Luokkarakenne hahmotelma kuinka tilasto statiikka tullaan hakemaan pelinkehittä
 ![Class diagrman full](https://github.com/lahjo/palvelinohjelmointi-harjoitustyo/blob/master/Diagram1.jpg)
 
 ### Tietokanta
+Tietokanta hahmotelma mitä tullaan käyttämään tilasto statiikan tallennus paikkana.
 ![ERD basic](https://github.com/lahjo/palvelinohjelmointi-harjoitustyo/blob/master/erdBasic.PNG)
 ![ERDFull](https://github.com/lahjo/palvelinohjelmointi-harjoitustyo/blob/master/ERDFull.png)
 
 ### Arkkitehtuuri kuvaus
+Yleiskuvaus käytetyistä teknologioista ja arkkitehtuuri ratkaisuista.
 ![Arkkitehtuuri](https://github.com/lahjo/palvelinohjelmointi-harjoitustyo/blob/master/esportOhjelmanArkkitehtuuri.png)
