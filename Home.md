@@ -13,6 +13,7 @@ Ohjelmistosuunnittelu
 
 ![Class diagrman full](https://github.com/lahjo/palvelinohjelmointi-harjoitustyo/blob/master/Diagram1.jpg)
 
+### Tietokanta
 ![ERD basic](https://github.com/lahjo/palvelinohjelmointi-harjoitustyo/blob/master/erdBasic.PNG)
 ![ERDFull](https://github.com/lahjo/palvelinohjelmointi-harjoitustyo/blob/master/ERDFull.png)
 
