@@ -15,7 +15,11 @@ Ohjelmaan on suuniteltu hyvin yksinkertainen käyttöliittymä jonka tiedot haet
 ![MatchDetail](https://github.com/lahjo/palvelinohjelmointi-harjoitustyo/blob/master/matchDetail.png)
 
 ### User Case
+Alla olevassa user case kuvassa on tehty hahmotelma hyödyistä mitä ohjelmalla saavutetaan henkilöiden näkökannalta.
+
 ![user case](https://github.com/lahjo/palvelinohjelmointi-harjoitustyo/blob/master/userCase.jpg)
+
+### Tiedon haku
 
 ![classDiagram](https://github.com/lahjo/palvelinohjelmointi-harjoitustyo/blob/master/Class%20Diagram1_1.jpg)
 
