@@ -52,3 +52,5 @@ Työnjako jakautui Front- ja Backend tyyppiseen jaoetteluun.
 Backend - Joonas Lähteinen : n.90h
 
 Frontend - Toni Pajukanta  : n.50h
+
+Frontend - Joonas Lähteinen
