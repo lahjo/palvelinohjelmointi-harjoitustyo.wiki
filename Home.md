@@ -1,11 +1,15 @@
 Ohjelmistosuunnittelu
 
 ### Yleiskuvaus
+
 Harjoitustyössä on pyritty suunnittelemaan sovellus Esport genreä pelaaville sekä seuraaville henkilöille jotka ovat kiinnostuneita turnauksien/otteluiden statiikoista. Ohjelmaa on myös mahdollista käyttää joukkue suorituksien analysoimiseen vedonlyöntiä silmälläpitäen. Ohjelmassa on tarkoitus näyttää syvällisesti ottelun tilastot mitkä usein jää pois muilta esport statiikka sivustoilta. Data kerätään omaan tietokantaan pelinkehittäjän omalta serveriltä realiajassa.
 
 Ohjelman on tarkoitus helpottaa vedonlyöntiä harrastavien henkilöiden tiedon etsintää sekä sen analysointia kun he haluavat saada selville joukkueiden suorituksia eri otteluissa/turnauksissa.
 
 ### Mockup
+
+Ohjelmaan on suuniteltu hyvin yksinkertainen käyttöliittymä jonka tiedot haetaan omasta tietokannasta ja näytetään sivulla PHP:n avulla.
+
 ![frontpage](https://github.com/lahjo/palvelinohjelmointi-harjoitustyo/blob/master/frontpage.png)
 ![Match](https://github.com/lahjo/palvelinohjelmointi-harjoitustyo/blob/master/match.png)
 ![MatchDetail](https://github.com/lahjo/palvelinohjelmointi-harjoitustyo/blob/master/matchDetail.png)
