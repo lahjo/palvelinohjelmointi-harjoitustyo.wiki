@@ -22,10 +22,7 @@ Alla olevassa user case kuvassa on tehty hahmotelma hyödyistä mitä ohjelmalla
 ### Tiedon haku
 Luokkarakenne hahmotelma kuinka tilasto statiikka tullaan hakemaan pelinkehittäjän rajapinnasta omaan tietokantaan.
 
-Basic:
 ![classDiagram](https://github.com/lahjo/palvelinohjelmointi-harjoitustyo/blob/master/Class%20Diagram1_1.jpg)
-
-Atributteineen:
 ![Class diagrman full](https://github.com/lahjo/palvelinohjelmointi-harjoitustyo/blob/master/Diagram1.jpg)
 
 ### Tietokanta
