@@ -49,5 +49,6 @@ Yleiskuvaus käytetyistä teknologioista ja arkkitehtuuri ratkaisuista.
 ### Työnjako
 Työnjako jakautui Front- ja Backend tyyppiseen jaoetteluun. 
 
-Backend - Joonas Lähteinen : 90h
-Frontend - Toni Pajukanta  : 50h
+Backend - Joonas Lähteinen : n.90h
+
+Frontend - Toni Pajukanta  : n.50h
