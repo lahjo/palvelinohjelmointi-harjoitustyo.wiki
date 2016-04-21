@@ -1,5 +1,8 @@
 Ohjelmistosuunnittelu
 
+### Yleiskuvaus
+
+### Mockup
 ![frontpage](https://github.com/lahjo/palvelinohjelmointi-harjoitustyo/blob/master/frontpage.png)
 ![Match](https://github.com/lahjo/palvelinohjelmointi-harjoitustyo/blob/master/match.png)
 ![MatchDetail](https://github.com/lahjo/palvelinohjelmointi-harjoitustyo/blob/master/matchDetail.png)
