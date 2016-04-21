@@ -6,6 +6,4 @@ Welcome to the palvelinohjelmointi-harjoitustyo wiki!
 
 ![Class diagrman full](https://github.com/lahjo/palvelinohjelmointi-harjoitustyo/blob/master/Diagram1.jpg)
 
-![erd basic](https://github.com/lahjo/palvelinohjelmointi-harjoitustyo/blob/master/erdBasic.PNG)
-
 ![ERDFull](https://github.com/lahjo/palvelinohjelmointi-harjoitustyo/blob/master/ERDFull.png)
