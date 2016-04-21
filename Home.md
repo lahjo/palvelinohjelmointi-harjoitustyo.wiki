@@ -22,17 +22,24 @@ Alla olevassa user case kuvassa on tehty hahmotelma hyödyistä mitä ohjelmalla
 ### Tiedon haku
 Luokkarakenne hahmotelma kuinka tilasto statiikka tullaan hakemaan pelinkehittäjän rajapinnasta omaan tietokantaan.
 
+
+****Yleis hahmotelma:
+
 ![classDiagram](https://github.com/lahjo/palvelinohjelmointi-harjoitustyo/blob/master/Class%20Diagram1_1.jpg)
+
+****Syvennetty hahmotelma:
+
 ![Class diagrman full](https://github.com/lahjo/palvelinohjelmointi-harjoitustyo/blob/master/Diagram1.jpg)
 
 ### Tietokanta
 Tietokanta hahmotelma mitä tullaan käyttämään tilasto statiikan tallennus paikkana.
 
-Yleis hahmotelma:
+****Yleis hahmotelma:
 
 ![ERD basic](https://github.com/lahjo/palvelinohjelmointi-harjoitustyo/blob/master/erdBasic.PNG)
 
-Syvennetty hahmotelma:
+****Syvennetty hahmotelma:
+
 ![ERDFull](https://github.com/lahjo/palvelinohjelmointi-harjoitustyo/blob/master/ERDFull.png)
 
 ### Arkkitehtuuri kuvaus
