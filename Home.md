@@ -1,6 +1,8 @@
 Ohjelmistosuunnittelu
 
-![Arkkitehtuuri](https://github.com/lahjo/palvelinohjelmointi-harjoitustyo/blob/master/esportOhjelmanArkkitehtuuri.png)
+![frontpage](https://github.com/lahjo/palvelinohjelmointi-harjoitustyo/blob/master/frontpage.png)
+![Match](https://github.com/lahjo/palvelinohjelmointi-harjoitustyo/blob/master/match.png)
+![MatchDetail](https://github.com/lahjo/palvelinohjelmointi-harjoitustyo/blob/master/matchDetail.png)
 
 ![user case](https://github.com/lahjo/palvelinohjelmointi-harjoitustyo/blob/master/userCase.jpg)
 
@@ -10,3 +12,5 @@ Ohjelmistosuunnittelu
 
 ![ERD basic](https://github.com/lahjo/palvelinohjelmointi-harjoitustyo/blob/master/erdBasic.PNG)
 ![ERDFull](https://github.com/lahjo/palvelinohjelmointi-harjoitustyo/blob/master/ERDFull.png)
+
+![Arkkitehtuuri](https://github.com/lahjo/palvelinohjelmointi-harjoitustyo/blob/master/esportOhjelmanArkkitehtuuri.png)
