@@ -1,4 +1,4 @@
-Welcome to the palvelinohjelmointi-harjoitustyo wiki!
+Ohjelmistosuunnittelu
 
 ![user case](https://github.com/lahjo/palvelinohjelmointi-harjoitustyo/blob/master/userCase.jpg)
 
