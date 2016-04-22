@@ -65,4 +65,4 @@ Frontend - Joonas Lähteinen
 
 # Toteutus
 
-xcvbvcbxc
+Toteutuksessa työ voidaan jakaa kahteen osioon Front- ja Backend. Backendissä tietokantaan pelkästään lisätään dataa omaan tietokantaan joka on saatu JSON tiedostojen parseauksista.
