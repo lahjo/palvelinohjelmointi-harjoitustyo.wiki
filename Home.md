@@ -62,3 +62,7 @@ Backend - Joonas Lähteinen : n.90h
 Frontend - Toni Pajukanta  : n.50h
 
 Frontend - Joonas Lähteinen
+
+# Toteutus
+
+xcvbvcbxc
