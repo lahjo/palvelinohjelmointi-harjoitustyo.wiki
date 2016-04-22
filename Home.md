@@ -42,6 +42,10 @@ Tietokanta hahmotelma mitä tullaan käyttämään tilasto statiikan tallennus p
 
 ![ERDFull](https://github.com/lahjo/palvelinohjelmointi-harjoitustyo/blob/master/ERDFull.png)
 
+Sekvenssikaavio joka kuvaa olioiden välistä vuorovaikutusta toisiinsa nähden.
+
+![Sequence](https://github.com/lahjo/palvelinohjelmointi-harjoitustyo/blob/master/SequenceDiagram1.jpg)
+
 ### Arkkitehtuuri kuvaus
 Kokonaisarkkitehtuuri kuvaus
 
