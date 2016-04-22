@@ -43,6 +43,10 @@ Tietokanta hahmotelma mitä tullaan käyttämään tilasto statiikan tallennus p
 ![ERDFull](https://github.com/lahjo/palvelinohjelmointi-harjoitustyo/blob/master/ERDFull.png)
 
 ### Arkkitehtuuri kuvaus
+Kokonaisarkkitehtuuri kuvaus
+
+![packageDiagrman](https://github.com/lahjo/palvelinohjelmointi-harjoitustyo/blob/master/packageDiagram.png)
+
 Yleiskuvaus käytetyistä teknologioista ja arkkitehtuuri ratkaisuista.
 ![Arkkitehtuuri](https://github.com/lahjo/palvelinohjelmointi-harjoitustyo/blob/master/esportOhjelmanArkkitehtuuri.png)
 
