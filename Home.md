@@ -66,3 +66,9 @@ Frontend - Joonas Lähteinen
 # Toteutus
 
 Toteutuksessa työ voidaan jakaa kahteen osioon Front- ja Backend. Backendissä pelkästään lisätään dataa omaan tietokantaan joka on saatu JSON tiedostojen parseauksista. JSON parseauksessa käytetään viittä eri osoitetta joista tieodstot saadaan haettua. Osa linkesitä tarvitsee parametrejä joita saadaan datatiedostojen parseauksen yhteydessä.
+
+Frontend
+Frontendissä ensinmäisenä kysytään käyttäjä tunnusta ja salasanaa. Mikäli annettu tunnus on oikein kirjaudutaan sisään ja käyttäjälle näytetään pelin statiikka tietoja. Statiikka sivujen data rakentuu täysin tietokanta kyselyjen pohjalta.
+
+Backend
+Backendissä Käydään alue kohtaisesti turnauksien JSON tiedostot läpi jotka saadaan haettua tiettyjen url kyselyiden perusteella. Kun vaaditut tiedot on saatu kerättyä syötetään ne tietokantaan. Backednin php tiedostojen ajamiseen käytetään crontab ominaisuutta.
