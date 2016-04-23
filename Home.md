@@ -65,4 +65,4 @@ Frontend - Joonas Lähteinen
 
 # Toteutus
 
-Toteutuksessa työ voidaan jakaa kahteen osioon Front- ja Backend. Backendissä pelkästään lisätään dataa omaan tietokantaan joka on saatu JSON tiedostojen parseauksista. JSON parseauksessa käytetään viittä eri osoitetta joista tieodstot saadaan haettua. Osa linkesitä tarvitsee parametrejä joita saadaan pelin datatiedostojen parseauksen yhteydessä.
+Toteutuksessa työ voidaan jakaa kahteen osioon Front- ja Backend. Backendissä pelkästään lisätään dataa omaan tietokantaan joka on saatu JSON tiedostojen parseauksista. JSON parseauksessa käytetään viittä eri osoitetta joista tieodstot saadaan haettua. Osa linkesitä tarvitsee parametrejä joita saadaan datatiedostojen parseauksen yhteydessä.
