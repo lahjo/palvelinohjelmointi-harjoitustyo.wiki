@@ -54,15 +54,6 @@ Kokonaisarkkitehtuuri kuvaus
 Yleiskuvaus käytetyistä teknologioista ja arkkitehtuuri ratkaisuista.
 ![Arkkitehtuuri](https://github.com/lahjo/palvelinohjelmointi-harjoitustyo/blob/master/esportOhjelmanArkkitehtuuri.png)
 
-### Työnjako
-Työnjako jakautui Front- ja Backend tyyppiseen jaoetteluun. 
-
-Backend - Joonas Lähteinen : n.90h
-
-Frontend - Toni Pajukanta  : n.50h
-
-Frontend - Joonas Lähteinen
-
 # Toteutus
 
 Toteutuksessa työ voidaan jakaa kahteen osioon Front- ja Backend. Backendissä pelkästään lisätään dataa omaan tietokantaan joka on saatu JSON tiedostojen parseauksista. JSON parseauksessa käytetään viittä eri osoitetta joista tieodstot saadaan haettua. Osa linkesitä tarvitsee parametrejä joita saadaan datatiedostojen parseauksen yhteydessä.
